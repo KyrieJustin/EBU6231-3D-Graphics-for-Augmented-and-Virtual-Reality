@@ -1,0 +1,39 @@
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+Recordings/
+
+# Visual Studio generated files
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.opendb
+*.sdf
+*.ipch
+*.pdb
+*.ilk
+*.obj
+*.pch
+*.tlog
+*.lastbuildstate
+
+# OS and office temporary files
+.DS_Store
+Thumbs.db
+~$*
+
+# Demo videos exceed GitHub's normal per-file limit.
+Level 1 Demo video.MP4
+Level 2 Demo video.MP4

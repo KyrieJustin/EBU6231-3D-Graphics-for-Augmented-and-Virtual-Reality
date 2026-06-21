@@ -1,0 +1,55 @@
+Module: EBU6231 – 3D Graphics for Augmented and Virtual Reality
+Student Name: Yitao Luo
+QMUL ID: 221171268
+
+========================================================================
+STRETCH FEATURES & TECHNICAL HIGHLIGHTS
+========================================================================
+
+This document outlines the advanced features and technical implementations included in my submission, exceeding the core requirements.
+
+------------------------------------------------------------------------
+1. LEVEL 1: OpenGL ADVANCED IMPLEMENTATIONS
+------------------------------------------------------------------------
+
+[A] High-Resolution Bespoke Modelling (Modelling Complexity)
+   - Multi-Scale Voxel System: Implemented a mixed-resolution system using standard 1.0f voxels for the body and high-precision 0.25f voxels for facial features and text.
+   - Complex Asymmetric Posture: Unlike standard symmetrical models, I engineered a specific leaning pose where the left arm rests physically on the railing while the right arm hangs naturally with a curved hand geometry.
+   - Detailed Accessories: 
+     * Modelled a wristwatch with distinct strap and dial layers (embedded geometry).
+     * Created oversized sunglasses with a 3D frame structure and lens depth.
+   - "Split-Shorts" Logic: Implemented a specific spacing algorithm to visually separate the legs while maintaining the voxel aesthetic.
+
+[B] Advanced Animation & Mathematics (Procedural Animation)
+   - Micro-Animations:
+     * Eyebrow Raise: Used `sin(time)` functions to create rhythmic facial expressions.
+     * Breathing Effect: Applied subtle Y-axis scaling `glScalef` to simulate breathing.
+     * Scanner Glint: Implemented a procedural light scanning effect moving across the sunglasses coordinates.
+   - Environmental Physics:
+     * Dynamic Water: Vertex displacement using `sin(x) + cos(z)` algorithms to simulate flowing waves.
+     * Particle System: A procedural snow system generating 2000+ particles with randomized fall speeds and wind sway logic.
+
+[C] Advanced Lighting & Atmosphere
+   - Volumetric Fog: Enabled `GL_FOG` with `GL_EXP2` density to create atmospheric depth and blend distant mountains into the horizon.
+   - Gradient Colouring: The "LYT" neon text is not a flat colour; I implemented a mathematical gradient logic based on height (Y) and depth (Z) to simulate a glowing neon effect.
+
+[D] User Interaction (6-DOF Camera)
+   - Implemented a robust camera controller allowing toggling between "Cinematic Auto-Mode" and "Free-Roam Mode" (Key 'C').
+   - Full control: WASD (Move), Q/E (Rotate), R/F (Fly Up/Down), allowing inspection from any angle.
+
+------------------------------------------------------------------------
+2. LEVEL 2: UNITY CUSTOM DATA PIPELINE
+------------------------------------------------------------------------
+
+[A] Custom C++ to Unity Pipeline (Technical Proficiency)
+   - Instead of manually rebuilding models, I developed a custom data pipeline.
+   - C++ Exporter: Wrote a serialization function in OpenGL to export vertex and colour data to parsed text files.
+   - Unity Importer: Developed a C# script to parse these files and reconstruct the voxel meshes and colours with 100% precision.
+   - This ensures the "Reflecting Reality" criteria is perfectly preserved across platforms.
+
+[B] High-Fidelity Environment Integration
+   - Integrated the voxel character into a stylized Low-Poly "Sunny Farm" environment to match the aesthetic.
+   - Utilized Unity's URP (Universal Render Pipeline) for advanced real-time shadows and lighting.
+   - Implemented a VR Simulator script for First-Person exploration.
+
+========================================================================

@@ -1,0 +1,32 @@
+Module: EBU6231 – 3D Graphics for Augmented and Virtual Reality
+Student Name: Yitao Luo
+QMUL ID: 221171268
+
+========================================================================
+DEMO VIDEO SUBMISSION
+========================================================================
+
+Due to file size limits on QMPlus, the demo videos are hosted on QMUL OneDrive.
+Please use the links below to view or download.
+
+------------------------------------------------------------------------
+PRIMARY DOWNLOAD LINK (QMUL OneDrive) - RECOMMENDED
+------------------------------------------------------------------------
+The following folder contains BOTH Level 1 and Level 2 video files:
+
+> https://qmulprod-my.sharepoint.com/:f:/g/personal/jp2022213550_qmul_ac_uk/EqKz9oodbk1NvQm1Z8S9-6QB-G5mj7usFRjf3YQxabfRjg?e=maFyxC
+
+*Note: Please download the files for the best playback quality (1080p).*
+
+------------------------------------------------------------------------
+ALTERNATIVE STREAMING LINKS (Bilibili Backup)
+------------------------------------------------------------------------
+If you encounter any access issues with OneDrive, please use these streaming links as backups:
+
+1. Level 1 (OpenGL):
+> https://www.bilibili.com/video/BV1wRSMBpESR?vd_source=5052fc66a44a11ec308e903b686f18f0
+
+2. Level 2 (Unity VR):
+> https://www.bilibili.com/video/BV1HRSMBHEov?vd_source=5052fc66a44a11ec308e903b686f18f0
+
+========================================================================
